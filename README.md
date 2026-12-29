@@ -2,7 +2,7 @@
 
 bmiest.be: the front door of the bmiest World of Warcraft stream. A link hub and portfolio
 laid out as WoW's Adventure Guide: the stream and each project (overlay, Race to Dutch First,
-wishlist updater, design language) is an entry, its links are the loot.
+Bottom Tier, wishlist updater, design language) is an entry, its links are the loot.
 
 Static HTML, CSS and JavaScript, no build step. GitHub Pages serves `main` on bmiest.be.
 

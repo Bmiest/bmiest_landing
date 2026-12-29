@@ -28,3 +28,7 @@ FINISH: unreviewed and undocumented is unfinished; this build ends with the fini
 ## Change 2026-10-07: the hub opening
 
 User: the page should be as much about the tools as the stream, the OG should picture the hub, and YouTube joins the links. Chosen: "Hub opening". The guide opens on an Overview entry: the four tools as plates on a 2 x 2 board (real shots, one line each, each opening its entry), "Built for the raid, by the raider", and the channel loot (Watch on Twitch, YouTube, Clips, GitHub). The stream moved to its own entry, unchanged. og.png is a capture of that hub view. The direction contract above still holds; the FIRST VIEWPORT block now reads with the hub in the stage instead of the stream art.
+
+## Change 2026-12-29: Bottom Tier, the fifth tool
+
+Bottom Tier joins as an encounter between the race and the wishlist updater. The hub's board goes from 2 x 2 to two plates over three (both rows edge to edge); below 1100px the first plate runs across with a 2 x 2 under it. og.png still pictures the four-tool board.

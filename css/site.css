@@ -183,13 +183,16 @@ svg { display: block; }
 .loot--row { flex-direction: row; flex-wrap: wrap; }
 .loot--row .btn, .loot--row .drop { width: auto; }
 
-/* ---- the hub board: the four tools as plates, each a link to its entry ----------
+/* ---- the hub board: the five tools as plates, each a link to its entry ----------
+   Two over three on one six-column grid, so both rows run edge to edge.
    A plate is the ribbon's construction at poster size: a 1px slanted outline (ink-600,
    jade on hover and focus) around an ink-850 body with the real shot on top and a
    caption bar below, its head tile left like an encounter. */
 /* Absolute in its art box, so the board takes the space the text leaves and never pushes it. */
 .art--board { position: relative; }
-.board { position: absolute; inset: 0; list-style: none; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); grid-template-rows: repeat(2, minmax(0, 1fr)); gap: 12px; height: 100%; }
+.board { position: absolute; inset: 0; list-style: none; display: grid; grid-template-columns: repeat(6, minmax(0, 1fr)); grid-template-rows: repeat(2, minmax(0, 1fr)); gap: 12px; height: 100%; }
+.board li { grid-column: span 2; min-width: 0; min-height: 0; }
+.board li:nth-child(-n+2) { grid-column: span 3; }
 .plate { display: block; height: 100%; padding: 1px; background: var(--ink-600); color: var(--paper); text-decoration: none;
   clip-path: polygon(0 0, 100% 0, calc(100% - 16px) 100%, 0 100%); transition: background var(--t-fast) var(--ease); }
 .plate__in { display: grid; grid-template-rows: minmax(0, 1fr) auto; height: 100%; background: var(--ink-850);
@@ -284,6 +287,25 @@ svg { display: block; }
   .guide { height: max(700px, calc(100svh - var(--top-h) - var(--tick-h))); }
   .stage { height: 100%; }
 }
+/* The lower row's plates are a third of the stage: their one-liner may take two lines,
+   and on the narrowest stages only the name stays. */
+@media (min-width: 1100px) {
+  .board li:nth-child(n+3) .plate__cap { height: 68px; padding-right: 22px; }
+  .board li:nth-child(n+3) .plate__s { white-space: normal; line-height: 1.25; }
+}
+@media (min-width: 1100px) and (max-width: 1299px) {
+  .board li:nth-child(n+3) .plate__cap { height: 56px; }
+  .board li:nth-child(n+3) .plate__head { flex-basis: 44px; }
+  .board li:nth-child(n+3) .plate__t { padding-left: 10px; }
+  .board li:nth-child(n+3) .plate__n { font-size: 15px; white-space: normal; }
+  .board li:nth-child(n+3) .plate__s { display: none; }
+}
+/* Seven encounters under the name: on short windows they take the jump strip's 48px. */
+@media (min-width: 1100px) and (max-height: 920px) {
+  .journal { padding-top: 24px; }
+  .journal__list { gap: 6px; }
+  .enc__bar { height: 48px; }
+}
 /* The wipe runs along the family slant: its leading edge leans down and to the right. */
 @keyframes wipe {
   from { clip-path: polygon(100% 0, 100% 0, calc(100% + 80px) 100%, calc(100% + 80px) 100%); }
@@ -352,13 +374,16 @@ svg { display: block; }
   .entry--stream .abil { order: 5; }
   /* The hub is the top of the stack here, so its row in the jump strip would point at what follows it. */
   .journal__list li:has(#tab-hub) { display: none; }
-  /* The hub on phones: heading and loot first, then the board as a 2 x 2 of thumbnails. */
+  /* The hub on phones: heading and loot first, then the board: the first plate across, a 2 x 2 of thumbnails under it. */
   .entry--hub { display: flex; flex-direction: column; }
   .entry--hub .entry__body { order: 1; padding-top: 0; }
   .entry--hub .art { order: 2; margin-top: 24px; }
   .entry--hub .loot { margin-top: 18px; }
-  .board { position: static; height: auto; grid-template-rows: none; }
+  .board { position: static; height: auto; grid-template-columns: repeat(2, minmax(0, 1fr)); grid-template-rows: none; }
+  .board li, .board li:nth-child(-n+2) { grid-column: auto; }
+  .board li:first-child { grid-column: 1 / -1; }
   .plate__shot { aspect-ratio: 4 / 3; height: auto; }
+  .board li:first-child .plate__shot { aspect-ratio: 2 / 1; }
 }
 @media (max-width: 720px) {
   :root { --gut: 16px; --top-h: 72px; }

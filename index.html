@@ -5,12 +5,12 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' https://stats.bmiest.be; style-src 'self' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' https://render.worldofwarcraft.com; connect-src https://decapi.me https://raider.io https://racetodutchfirst.nl https://stats.bmiest.be; base-uri 'none'; form-action 'none'">
 <title>bmiest · World of Warcraft on Twitch</title>
-<meta name="description" content="bmiest: a World of Warcraft raider on Twitch and YouTube, and the tools behind the stream: an OBS overlay, Race to Dutch First, a WoWAudit wishlist updater and the design language that ties them together.">
+<meta name="description" content="bmiest: a World of Warcraft raider on Twitch and YouTube, and the tools behind the stream: an OBS overlay, Race to Dutch First, raid boss fights in 3D, a WoWAudit wishlist updater and the design language that ties them together.">
 <meta name="theme-color" content="#0a0b0d">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://bmiest.be/">
 <meta property="og:title" content="bmiest · World of Warcraft on Twitch">
-<meta property="og:description" content="The tools behind a raiding stream: the overlay, Race to Dutch First, the wishlist updater and the design language. Live Wed + Sun 20:00 on Twitch.">
+<meta property="og:description" content="The tools behind a raiding stream: the overlay, Race to Dutch First, Bottom Tier, the wishlist updater and the design language. Live Wed + Sun 20:00 on Twitch.">
 <meta property="og:image" content="https://bmiest.be/og.png">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
@@ -72,7 +72,7 @@
         <li><a class="enc" id="tab-hub" href="#hub" aria-current="true">
           <span class="enc__bar"><span class="enc__in">
             <span class="enc__head enc__head--mark"><img src="img/heads/hub.svg" width="32" height="32" alt=""></span>
-            <span class="enc__t"><span class="enc__n" data-i18n="e.hub">Overview</span><span class="enc__s" data-i18n="e.hub.s">4 tools · 1 stream</span></span>
+            <span class="enc__t"><span class="enc__n" data-i18n="e.hub">Overview</span><span class="enc__s" data-i18n="e.hub.s">5 tools · 1 stream</span></span>
           </span></span>
         </a></li>
         <li><a class="enc" id="tab-stream" href="#stream">
@@ -91,6 +91,12 @@
           <span class="enc__bar"><span class="enc__in">
             <span class="enc__head enc__head--mark"><img src="img/heads/race.svg" width="32" height="32" alt=""></span>
             <span class="enc__t"><span class="enc__n">Race to Dutch First</span><span class="enc__s">racetodutchfirst.nl</span></span>
+          </span></span>
+        </a></li>
+        <li><a class="enc" id="tab-bottomtier" href="#bottomtier">
+          <span class="enc__bar"><span class="enc__in">
+            <span class="enc__head enc__head--mark"><img src="img/heads/bottomtier.svg" width="32" height="32" alt=""></span>
+            <span class="enc__t"><span class="enc__n">Bottom Tier</span><span class="enc__s">bottomtier.bmiest.be</span></span>
           </span></span>
         </a></li>
         <li><a class="enc" id="tab-wishlist" href="#wishlist">
@@ -123,6 +129,10 @@
             <img class="plate__shot" src="img/shots/race.webp" width="1440" height="900" alt="" decoding="async">
             <span class="plate__cap"><span class="plate__head plate__head--mark"><img src="img/heads/race.svg" width="32" height="32" alt=""></span><span class="plate__t"><span class="plate__n">Race to Dutch First</span><span class="plate__s" data-i18n="s.race">Live race of Dutch guilds to Cutting Edge</span></span></span>
           </span></a></li>
+          <li><a class="plate" href="#bottomtier"><span class="plate__in">
+            <img class="plate__shot" src="img/shots/bottomtier.webp" width="1440" height="900" alt="" decoding="async">
+            <span class="plate__cap"><span class="plate__head plate__head--mark"><img src="img/heads/bottomtier.svg" width="32" height="32" alt=""></span><span class="plate__t"><span class="plate__n">Bottom Tier</span><span class="plate__s" data-i18n="s.bottomtier">Raid boss fights in 3D, before you pull</span></span></span>
+          </span></a></li>
           <li><a class="plate" href="#wishlist"><span class="plate__in">
             <img class="plate__shot" src="img/shots/wishlist.webp" width="1440" height="900" alt="" decoding="async">
             <span class="plate__cap"><span class="plate__head plate__head--mark"><img src="img/heads/wishlist.svg" width="32" height="32" alt=""></span><span class="plate__t"><span class="plate__n" data-i18n="e.wishlist">Wishlist updater</span><span class="plate__s" data-i18n="s.wishlist">Your WoWAudit wishlist, filled in daily</span></span></span>
@@ -136,7 +146,7 @@
       <div class="entry__body">
         <div class="entry__text">
           <h2 class="entry__h" id="h-hub"><span data-i18n="h.hubA">Built for the raid,</span> <em data-i18n="h.hubB">by the raider</em></h2>
-          <p class="entry__p" data-i18n="p.hub">Everything here runs for real on raid nights: the overlay on stream, the race on Dutch guilds' screens, the wishlist before every raid. Pick a tool to see it running.</p>
+          <p class="entry__p" data-i18n="p.hub">Everything here runs for real: the overlay on stream, the race on Dutch guilds' screens, the boss fights before the pull, the wishlist before every raid. Pick a tool to see it running.</p>
         </div>
         <ul class="loot loot--row">
           <li><a class="btn js-watch" href="https://www.twitch.tv/bmiest"><svg aria-hidden="true"><use href="#i-twitch"/></svg><span class="js-watch-label" data-i18n="watch">Watch on Twitch</span></a></li>
@@ -217,6 +227,27 @@
       </div>
     </article>
 
+    <article class="entry entry--project" id="bottomtier" aria-labelledby="h-bottomtier">
+      <figure class="art art--shot">
+        <img src="img/shots/bottomtier.webp" width="1440" height="900" alt="Bottom Tier paused in the Nek'zali fight on Heroic: the raid gathers in the Hungering Pyre circle beside the boss, with the list of mechanics on the left and the timeline below." data-i18n-alt="alt.bottomtier" loading="lazy" decoding="async">
+        <figcaption><span class="pill" data-i18n="cap.live">Live site</span><span class="shot__url">bottomtier.bmiest.be</span></figcaption>
+      </figure>
+      <div class="entry__body">
+        <div class="entry__text">
+          <h2 class="entry__h" id="h-bottomtier">Bottom Tier</h2>
+          <p class="entry__p" data-i18n="p.bottomtier">Watch a whole raid boss fight in 3D before you pull: pause, scrub and see what your role has to do. The Worldcore is based on PTR information, and the app says where a room or timing is estimated.</p>
+          <ul class="abil">
+            <li><span class="abil__k" data-i18n="a.bosses">Bosses</span><span class="abil__v">1 Venomous Abyss · 7 Worldcore</span></li>
+            <li><span class="abil__k" data-i18n="a.levels">Levels</span><span class="abil__v">Normal · Heroic · Mythic</span></li>
+            <li><span class="abil__k" data-i18n="a.models">Models</span><span class="abil__v" data-i18n="v.models">our own, no game assets</span></li>
+          </ul>
+        </div>
+        <ul class="loot">
+          <li><a class="btn btn--quiet" href="https://bottomtier.bmiest.be/"><span data-i18n="open.bottomtier">Watch a fight</span><svg aria-hidden="true"><use href="#i-out"/></svg></a></li>
+        </ul>
+      </div>
+    </article>
+
     <article class="entry entry--project" id="wishlist" aria-labelledby="h-wishlist">
       <figure class="art art--shot">
         <img src="img/shots/wishlist.webp" width="1440" height="900" alt="The wishlist dashboard: tonight's raid at 20:00, the upgrades each boss can drop for Shiftheal, and the history of runs." data-i18n-alt="alt.wishlist" loading="lazy" decoding="async">
@@ -261,11 +292,11 @@
       <div class="entry__body">
         <div class="entry__text">
           <h2 class="entry__h" id="h-design" data-i18n="e.design">Design language</h2>
-          <p class="entry__p" data-i18n="p.design">One language for the overlay, the race and the wishlist: flat ink, slanted edges, jade for live and gold only when it's earned. This page is built from it too.</p>
+          <p class="entry__p" data-i18n="p.design">One language for the overlay, the race, Bottom Tier and the wishlist: flat ink, slanted edges, jade for live and gold only when it's earned. This page is built from it too.</p>
           <ul class="abil">
             <li><span class="abil__k" data-i18n="a.type">Type</span><span class="abil__v">Outfit · JetBrains Mono</span></li>
             <li><span class="abil__k" data-i18n="a.shape">Shape</span><span class="abil__v" data-i18n="v.shape">one slant, trailing edge</span></li>
-            <li><span class="abil__k" data-i18n="a.used">Used by</span><span class="abil__v" data-i18n="v.used">3 products + this page</span></li>
+            <li><span class="abil__k" data-i18n="a.used">Used by</span><span class="abil__v" data-i18n="v.used">4 products + this page</span></li>
           </ul>
         </div>
         <ul class="loot">
